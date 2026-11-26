@@ -250,7 +250,7 @@ Support varies by engine, server version and account privileges. [Oracle Instant
 
 - **macOS, Windows and Linux:** native macOS menus and window controls, a unified application header on Windows, and a native Wayland/X11 window on Linux.
 - **Light and dark themes:** adjustable interface zoom and editor font size.
-- **Eight interface languages:** English, Spanish, French, Brazilian Portuguese, German, Polish, Simplified Chinese and Japanese. Follow the system language or choose one in Settings.
+- **Nine interface languages:** English, Spanish, French, Brazilian Portuguese, German, Polish, Simplified Chinese, Japanese and Vietnamese. Follow the system language or choose one in Settings.
 - **OS credential storage:** saved passwords use macOS Keychain, Windows Credential Manager or the Linux Secret Service (GNOME Keyring, KWallet), rather than the connections file.
 - **Dialogs that fit small windows:** backup, schema search, routine and scheduler dialogs scroll their content, while their action buttons stay visible at the bottom.
 

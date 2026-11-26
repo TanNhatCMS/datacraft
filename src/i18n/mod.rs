@@ -25,10 +25,11 @@ pub enum Lang {
     Zh,
     Ja,
     Pl,
+    Vi,
 }
 
 impl Lang {
-    pub const ALL: [Lang; 8] = [
+    pub const ALL: [Lang; 9] = [
         Lang::En,
         Lang::Es,
         Lang::Fr,
@@ -37,6 +38,7 @@ impl Lang {
         Lang::Pl,
         Lang::Zh,
         Lang::Ja,
+        Lang::Vi,
     ];
 
     /// Name of the language written in that language (for the selector).
@@ -50,6 +52,7 @@ impl Lang {
             Lang::Zh => "简体中文",
             Lang::Ja => "日本語",
             Lang::Pl => "Polski",
+            Lang::Vi => "Tiếng Việt",
         }
     }
 
@@ -64,6 +67,7 @@ impl Lang {
             Lang::Zh => Some(include_str!("../../locales/zh-Hans.json")),
             Lang::Ja => Some(include_str!("../../locales/ja.json")),
             Lang::Pl => Some(include_str!("../../locales/pl.json")),
+            Lang::Vi => Some(include_str!("../../locales/vi.json")),
         }
     }
 
@@ -87,6 +91,7 @@ impl Lang {
             "zh" => Lang::Zh,
             "ja" => Lang::Ja,
             "pl" => Lang::Pl,
+            "vi" => Lang::Vi,
             _ => Lang::En,
         }
     }
@@ -373,6 +378,7 @@ mod tests {
             ("zh-TW", Lang::Zh),
             ("ja-JP", Lang::Ja),
             ("pl-PL", Lang::Pl),
+            ("vi-VN", Lang::Vi),
             ("en-US", Lang::En),
             ("ko-KR", Lang::En),
             ("", Lang::En),
